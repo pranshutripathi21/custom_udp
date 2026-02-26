@@ -1,0 +1,14 @@
+# Executables
+*.exe
+
+# Text test files
+*.txt
+
+# Output files
+output.txt
+received_file.txt
+input.txt
+
+# Build artifacts
+*.o
+*.obj
